@@ -1,0 +1,23 @@
+{
+  "name": "@sas/scanner",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.600.0",
+    "@hono/node-server": "^1.12.0",
+    "@sas/sdk": "*",
+    "dotenv": "^16.4.5",
+    "hono": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4",
+    "typescript-config": "*"
+  }
+}
