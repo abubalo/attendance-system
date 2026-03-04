@@ -1,0 +1,25 @@
+{
+  "name": "@sas/db",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./queries": "./src/queries/index.ts"
+  },
+  "scripts": {
+    "generate": "drizzle-kit generate",
+    "migrate": "drizzle-kit migrate",
+    "studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "@sas/types": "*",
+    "drizzle-orm": "^0.44.0"
+  },
+  "devDependencies": {
+    "@sas/typescript-config": "*",
+    "@cloudflare/workers-types": "^4.20240718.0",
+    "drizzle-kit": "^0.31.9",
+    "typescript": "^5.5.4"
+  }
+}

@@ -1,0 +1,23 @@
+name = "attendance-api"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# ── Local Dev ─────────────────────────────────────────────────────────────────
+# Secrets go in .dev.vars (gitignored)
+# Non-secret vars go here under [vars]
+
+[vars]
+DATA_SOURCE = "mock"
+SCANNER_SERVICE_URL = "http://localhost:3001"
+
+# ── D1 Database ───────────────────────────────────────────────────────────────
+[[d1_databases]]
+binding = "DB"
+database_name = "attendance-db"
+database_id = "YOUR_D1_DATABASE_ID" # replace after running: wrangler d1 create attendance-db
+
+# ── R2 Bucket ─────────────────────────────────────────────────────────────────
+[[r2_buckets]]
+binding = "BIOMETRIC_BUCKET"
+bucket_name = "attendance-biometrics"
