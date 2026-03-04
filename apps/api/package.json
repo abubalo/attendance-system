@@ -1,0 +1,23 @@
+{
+  "name": "@sas/api",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "cf-typegen": "wrangler types"
+  },
+  "dependencies": {
+    "@sas/db": "*",
+    "@sas/types": "*",
+    "hono": "^4.5.0",
+    "drizzle-orm": "^0.44.0"
+  },
+  "devDependencies": {
+    "@sas/typescript-config": "*",
+    "@cloudflare/workers-types": "^4.20240718.0",
+    "wrangler": "^3.65.0",
+    "typescript": "^5.5.4"
+  }
+}
